@@ -68,7 +68,7 @@ export function ShopPageClient({
           <div className="filter-box">
             <h4>التصنيفات الفرعية</h4>
             <div id="subcatList">
-              {subcats.map((s) => (
+              {subcats.map((s, i) => (
                 <div
                   key={s.id}
                   className={`filter-item${i === 0 ? " active" : ""}`}
